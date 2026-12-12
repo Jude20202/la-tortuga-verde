@@ -196,7 +196,7 @@ window.LTV_DATA = {
       },
       {
         name: { es: 'Café en el lobby', en: 'Lobby coffee' },
-        desc: { es: 'Café caliente gratis para amanecer viendo las olas antes de la sesión de yoga o surf.', en: 'Free morning coffee for overnight guests before 8 AM yoga or dawn-patrol surf.' },
+        desc: { es: 'Café caliente gratis para amanecer viendo las olas antes de salir a surfear o caminar por la playa.', en: 'Free morning coffee for overnight guests before dawn-patrol surf or a walk on the beach.' },
         price: { es: 'Gratis para huéspedes', en: 'Free for guests' }
       }
     ],
