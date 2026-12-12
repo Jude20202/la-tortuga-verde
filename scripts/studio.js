@@ -57,7 +57,7 @@
   function content(n){
     const day=dayLabel();
     return [
-      [t('Liberación de','Baby sea turtle'),t('tortuguitas.','release.'),(day?day+'   ·   ':'')+'4:30 PM',t('Entrada libre. Confirmá si hay nacimientos.','Free to attend. Check for hatchlings first.'),t('Sin flash, sin luces y sin tocarlas.','No flash, no lights, no touching.')],
+      [t('Liberación de','Baby sea turtle'),t('tortuguitas.','release.'),(day?day+'   ·   ':'')+'4:30 PM',t('Entrada libre. Confirmá si hay nacimientos.','Free to attend. Check for hatchlings first.'),t('Sin flash ni luces. No tocarlas una vez liberadas.','No flash or lights. No touching once released.')],
       [t('Pasá el día','Spend a day'),t('en la playa.','by the sea.'),t('$15 por persona','$15 per guest'),t('Todo el pase se canjea en comida y bebida.','Use the full pass for food and drinks.'),t('Fines de semana y feriados. Entrada libre.','Weekends and holidays. Free beach entry.')],
       [t('Dormí entre','Sleep beneath'),t('palmeras.','the palms.'),t('Desde $'+rate()+' la noche','From $'+rate()+' a night'),t('Habitaciones para dos y casas para familias.','Rooms for two and houses for families.'),t('Ventilador incluido. A/C +$10. Sin agua caliente.','Fan included. A/C +$10. No hot water.')],
       [t('Cómo llegar','On your way'),t('a El Esterón.','to El Esterón.'),t('Guardá la ruta','Save the route'),t('Shuttle de El Tunco o traslado desde SAL.','El Tunco shuttle or transfer from SAL.'),t('Lancha de La Unión a Potosí, Nicaragua.','Boat from La Unión to Potosí, Nicaragua.')],
