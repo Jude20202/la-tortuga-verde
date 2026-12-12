@@ -142,7 +142,8 @@ details p+p{margin-top:9px}
 .release strong{font-size:20px;font-weight:570}
 .release .live:before{background:#b4d99c;box-shadow:0 0 0 4px #d4ffb91a}
 .san-main .btn,.day .btn{margin-top:24px}
-.protocol{font-size:15px;margin-top:25px;max-width:55ch}
+.protocol{font-size:15px;line-height:1.48;margin-top:25px;max-width:52ch;padding:14px 16px;border-left:3px solid #f2c889;background:rgba(255,251,237,.08);border-radius:0 5px 5px 0;color:#f5f5e8ee}
+.protocol strong{display:block;color:#f2c889;font-size:16px;font-weight:700;margin-bottom:4px}
 .sam{border-top:1px solid #ffffff40;display:flex;align-items:center;gap:4%;padding:35px 0 45px}
 .sam img{width:114px;aspect-ratio:1;border-radius:50%}
 .sam h3{font-style:italic;white-space:nowrap}
@@ -395,7 +396,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
   .release .live{font-size:18px}
   .release [data-count]{font-size:14px}
   .san-main .btn,.day .btn{width:100%;margin-top:19px;min-height:49px}
-  .protocol{margin-top:17px;font-size:15px}
+  .protocol{margin-top:18px;font-size:15px;padding:13px 14px}
   .sanctuary .disclosure{border-color:#fff4}
 
   .food-pic .photo{aspect-ratio:2}
