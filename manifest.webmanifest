@@ -1,0 +1,13 @@
+{
+  "name": "La Tortuga Verde · Playa El Esterón",
+  "short_name": "La Tortuga Verde",
+  "start_url": "./",
+  "lang": "es",
+  "background_color": "#fbf8ef",
+  "theme_color": "#123f32",
+  "display": "browser",
+  "icons": [
+    {"src":"assets/brand/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"assets/brand/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
