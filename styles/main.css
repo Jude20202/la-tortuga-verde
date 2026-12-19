@@ -290,10 +290,25 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
 #q-error:not(:empty){margin-block:10px;padding-block:6px;font-weight:600;font-size:15px;color:#913d1a}
 #q-error .link{display:flex;width:fit-content;color:var(--ink);min-height:44px;text-align:left;justify-content:start}
 #extras{padding-block:5px;border-block:1px solid var(--hair)}
-#extras label:not(#meal-choice){display:flex;align-items:center;gap:10px;font-size:15px;cursor:pointer;min-height:46px}
-#extras label>span:last-child{margin-left:auto;font-size:14px;white-space:nowrap}
-#extras input{margin:0;accent-color:var(--ink);width:20px;height:20px;flex-shrink:0}
-#meal-choice{margin:8px 0 12px}
+#extras label:not(#promo-row){display:flex;align-items:center;gap:10px;font-size:15px;cursor:pointer;min-height:46px}
+#extras label:not(#promo-row)>span:last-child{margin-left:auto;font-size:14px;white-space:nowrap}
+#extras input[type=checkbox]{margin:0;accent-color:var(--ink);width:20px;height:20px;flex-shrink:0}
+#promo-row{margin:8px 0 12px}
+#heart-live-box{margin:12px 0;padding:12px 14px;border-radius:6px;border:1px solid var(--hair);background:#f4f7f1}
+#heart-status{font-size:14px;font-weight:620;line-height:1.4}
+#heart-status.avail{color:#14532d}
+#heart-status.busy{color:#991b1b}
+#heart-alts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#heart-alts:empty{display:none}
+#heart-alts button{padding:7px 11px;min-height:40px;font-size:13px;font-weight:600;border-radius:4px;border:1px solid var(--ink);color:var(--ink);background:#fffdf7}
+#heart-hold-fields{margin-top:10px;padding-top:10px;border-top:1px solid var(--hair)}
+.heart-inputs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:460px){.heart-inputs{grid-template-columns:1fr}}
+.heart-lock{width:100%;margin-top:10px;min-height:46px;font-size:15px}
+#heart-confirm-msg{margin-top:8px;font-weight:600}
+#heart-confirm-msg:empty{display:none}
+#room-more{display:inline-flex;margin-top:14px;font-size:15px;border:0}
+#room-more[aria-expanded=true] .ic{transform:rotate(180deg)}
 #breakdown{margin:12px 0 0;color:var(--ink)}
 #breakdown:empty{display:none}
 #q-copy{min-height:44px;font-size:14px;gap:8px}
@@ -453,7 +468,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
   .quote-head h2{font-size:clamp(31px,9.1vw,42px)}
   .fields{padding-top:14px}
   .people-field{margin-top:9px}
-  #extras label:not(#meal-choice){min-height:45px}
+  #extras label:not(#promo-row){min-height:45px}
   .quote-end{padding-block:9px max(12px,env(safe-area-inset-bottom))}
   .quote-end .small{font-size:13px}
   .quote-tally>div{font-size:15px}
@@ -477,7 +492,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
   .map-links{gap:6px}.map-links .link{font-size:12px;gap:3px}
   .room-list summary{gap:6px}.room-list summary>span:first-child{font-size:19px}
   .room-list .rate{font-size:14px;min-width:63px}
-  #extras label:not(#meal-choice),#extras label>span:last-child{font-size:13px}
+  #extras label:not(#promo-row),#extras label:not(#promo-row)>span:last-child{font-size:13px}
   .date-fields{gap:7px}input[type=date]:not([type=checkbox]){padding-inline:5px}
   .exp-head h2{font-size:34px}
 }

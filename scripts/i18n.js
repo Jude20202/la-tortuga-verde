@@ -1,250 +1,1570 @@
-/* ==========================================================================
-   LA TORTUGA VERDE — BILINGUAL DATA & TRANSLATION ENGINE (ES-FIRST + EN)
-   Spanish uses authentic Salvadoran coastal "vos" tone ("recargás el alma",
-   "vení", "escapate"). English translates the beach vibe cleanly without
-   inflating luxury claims or obscuring honest fees.
-   ========================================================================== */
-
+/* Synced from Shared PMS DB (ltv-pms/ltv_shared.db): 33 Official Units + Official Menu */
 window.LTV_DATA = {
-  // Set to /api/v1 after connecting your server. Empty keeps the WhatsApp flow.
-  apiRoot: '',
-  whatsappNumber: '50373389646',
-  gps: '13.1706, -88.0753',
-  plusCode: '765H5WCF+7R',
-
-  rooms: [
+  "apiRoot": "",
+  "whatsappNumber": "50373389646",
+  "gps": "13.1706, -88.0753",
+  "plusCode": "765H5WCF+7R",
+  "policyFlags": {
+    "currency": "USD",
+    "checkout_time_local": "14:00",
+    "checkin_window_local": "15:00-20:00",
+    "tax_mode": "INCLUSIVE",
+    "direct_couple_includes_breakfast": true,
+    "child_adult_age_cutoff": 11
+  },
+  "seasons": [
     {
-      id: 'canaleta-2',
-      category: 'couples',
-      baseEstimate: 45,
-      sleeps: 2,
-      tag: { es: 'Parejas · Clásica', en: 'Couples · Classic' },
-      name: { es: 'Habitación Doble "Canaleta 2"', en: 'Double Room "Canaleta 2"' },
-      beds: { es: 'Hasta 2 personas', en: 'Sleeps 2' },
-      desc: { es: 'Para dos. Pedí que te confirmen la distribución de las camas.', en: 'For two. Ask reception to confirm the bed layout.' },
-      priceLabel: { es: 'Desde $45/noche (2 pers.)', en: 'From $45/night (for 2)' },
-      priceNote: { es: '$60 c/ desayuno · +$10 A/C opcional', en: '$60 w/ breakfast · +$10 optional A/C' }
+      "code": "NAVIDAD_2026",
+      "name_es": "Navidad y Fin de Año 2026-2027",
+      "name_en": "Christmas & NY 2026-2027",
+      "season_type": "HIGH",
+      "start_date": "2026-12-15",
+      "end_date": "2027-01-08",
+      "priority": 100,
+      "min_nights": 2
     },
     {
-      id: 'canaleta-3',
-      category: 'couples',
-      baseEstimate: 45,
-      sleeps: 2,
-      tag: { es: 'Parejas · Frente al Jardín', en: 'Couples · Garden Path' },
-      name: { es: 'Habitación Doble "Canaleta 3"', en: 'Double Room "Canaleta 3"' },
-      beds: { es: 'Hasta 2 personas', en: 'Sleeps 2' },
-      desc: { es: '¿Venís con amigos? Consultá si hay dos dobles disponibles para tus fechas.', en: 'Coming with friends? Ask if two doubles are available for your dates.' },
-      priceLabel: { es: 'Desde $45/noche (2 pers.)', en: 'From $45/night (for 2)' },
-      priceNote: { es: '$60 c/ desayuno · +$10 A/C opcional', en: '$60 w/ breakfast · +$10 optional A/C' }
+      "code": "SEMANA_SANTA_2027",
+      "name_es": "Semana Santa 2027",
+      "name_en": "Easter Week 2027",
+      "season_type": "HIGH",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-28",
+      "priority": 100,
+      "min_nights": 3
     },
     {
-      id: 'accessible-pool',
-      category: 'accessible',
-      baseEstimate: 60,
-      sleeps: 3,
-      tag: { es: 'Accesible · Vista Piscina', en: 'Accessible · Pool View' },
-      name: { es: 'Doble Accesible Vista Piscina', en: 'Double Room Accessible Pool View' },
-      beds: { es: 'Vista a la piscina · Hasta 3', en: 'Pool view · Sleeps 3' },
-      desc: { es: 'Contanos qué necesitás para moverte con comodidad. Consultá por el carrito Mip Mip para cruzar la arena.', en: 'Let us know what access you need. Ask about the Mip Mip cart for crossing the sand.' },
-      priceLabel: { es: 'Desde $60/noche (ref.)', en: 'From $60/night (ref.)' },
-      priceNote: { es: 'Confirmá fecha y A/C por WhatsApp', en: 'Confirm exact dates & A/C on WhatsApp' }
+      "code": "FIESTAS_AGO_2027",
+      "name_es": "Fiestas Agostinas 2027",
+      "name_en": "August Holidays 2027",
+      "season_type": "HIGH",
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-06",
+      "priority": 100,
+      "min_nights": 2
     },
     {
-      id: 'triple-1br',
-      category: 'couples',
-      baseEstimate: 60,
-      sleeps: 3,
-      tag: { es: 'Trío / Surfistas', en: 'Trio / Surfers' },
-      name: { es: 'Habitación Triple (1 Dormitorio)', en: 'Triple Room (1 Bedroom)' },
-      beds: { es: 'Un dormitorio · Hasta 3', en: 'One bedroom · Sleeps 3' },
-      desc: { es: 'Un cuarto para tres. Si traés tablas, preguntanos dónde guardarlas.', en: 'A room for three. Ask where to store your boards.' },
-      priceLabel: { es: 'Desde $60/noche (ref.)', en: 'From $60/night (ref.)' },
-      priceNote: { es: '+$10 A/C opcional · Desayuno $2.50', en: '+$10 optional A/C · Breakfast $2.50' }
+      "code": "NAVIDAD_2027",
+      "name_es": "Navidad y Fin de Año 2027-2028",
+      "name_en": "Christmas & NY 2027-2028",
+      "season_type": "HIGH",
+      "start_date": "2027-12-15",
+      "end_date": "2028-01-08",
+      "priority": 100,
+      "min_nights": 2
     },
     {
-      id: 'canaleta-4',
-      category: 'families',
-      baseEstimate: 75,
-      sleeps: 4,
-      tag: { es: 'Cuádruple · Familia', en: 'Quadruple · Family' },
-      name: { es: 'Habitación Cuádruple "Canaleta 4"', en: 'Quadruple Room "Canaleta 4"' },
-      beds: { es: 'Hasta 4 personas', en: 'Sleeps 4' },
-      desc: { es: 'Un cuarto para los cuatro. Confirmá las camas antes de reservar.', en: 'One room for four. Ask us to confirm the beds before you book.' },
-      priceLabel: { es: 'Cotizar tarifa directa', en: 'Direct WhatsApp rate' },
-      priceNote: { es: 'Preguntá por promos 50% OFF entre semana', en: 'Ask about weekday 50% OFF promos' }
+      "code": "INDEP_2027",
+      "name_es": "Feriado Independencia 2027",
+      "name_en": "Independence Weekend",
+      "season_type": "HIGH",
+      "start_date": "2027-09-14",
+      "end_date": "2027-09-16",
+      "priority": 90,
+      "min_nights": 2
     },
     {
-      id: 'canaleta-1',
-      category: 'families',
-      baseEstimate: 95,
-      sleeps: 6,
-      tag: { es: 'Familiar · 3 Camas Dobles', en: 'Family · 3 Double Beds' },
-      name: { es: 'Habitación Familiar "Canaleta 1"', en: 'Family Room "Canaleta 1"' },
-      beds: { es: '3 camas dobles · Hasta 6 personas', en: '3 double beds · Sleeps 6' },
-      desc: {
-        es: 'Tres camas dobles para quedarse en familia o compartir entre amigos.',
-        en: 'Three double beds for a family or a group of friends.'
-      },
-      priceLabel: { es: 'Cotizar tarifa familiar', en: 'Family direct rate' },
-      priceNote: { es: 'Consultá disponibilidad y A/C (+$10/noche)', en: 'Confirm availability & +$10/night A/C' }
+      "code": "DIFUNTOS_2027",
+      "name_es": "Día de los Difuntos 2027",
+      "name_en": "All Souls Holiday",
+      "season_type": "HIGH",
+      "start_date": "2027-10-31",
+      "end_date": "2027-11-02",
+      "priority": 90,
+      "min_nights": 2
     },
     {
-      id: 'las-piedras-1',
-      category: 'houses',
-      baseEstimate: 110,
-      sleeps: 6,
-      tag: { es: 'Apartamento · Privacidad', en: 'Apartment · Self-Contained' },
-      name: { es: 'Apartamento "Las Piedras 1"', en: 'Apartment "Las Piedras 1"' },
-      beds: { es: 'Formato apartamento · Hasta 6 personas', en: 'Apartment format · Sleeps 6' },
-      desc: {
-        es: 'Más espacio y privacidad bajo los cocoteros para quedarte unos días más.',
-        en: 'An apartment tucked among coconut palms, with more space for longer stays.'
-      },
-      priceLabel: { es: 'Desde $90–$130/noche (est.)', en: 'From $90–$130/night (est.)' },
-      priceNote: { es: 'Tarifa exacta por fecha vía WhatsApp', en: 'Exact seasonal rate via WhatsApp' }
+      "code": "CARNAVAL_SM_2027",
+      "name_es": "Carnaval de San Miguel 2027",
+      "name_en": "San Miguel Carnival",
+      "season_type": "HIGH",
+      "start_date": "2027-11-26",
+      "end_date": "2027-11-28",
+      "priority": 80,
+      "min_nights": 2
     },
     {
-      id: 'los-mangos-2',
-      category: 'houses',
-      baseEstimate: 110,
-      sleeps: 6,
-      tag: { es: 'Apartamento · Sombra de Mangos', en: 'Apartment · Mango Grove' },
-      name: { es: 'Apartamento "Los Mangos 2"', en: 'Apartment "Los Mangos 2"' },
-      beds: { es: 'Formato apartamento · Hasta 6 personas', en: 'Apartment format · Sleeps 6' },
-      desc: {
-        es: 'Los árboles de mango le dan sombra al apartamento en las horas de más calor.',
-        en: 'Mature mango trees shade the apartment through the hottest part of the day.'
-      },
-      priceLabel: { es: 'Desde $90–$130/noche (est.)', en: 'From $90–$130/night (est.)' },
-      priceNote: { es: 'No talemos árboles: convivís con la naturaleza', en: 'Zero felled trees: immersed in living canopy' }
-    },
-    {
-      id: 'family-multiple',
-      category: 'families',
-      baseEstimate: 135,
-      sleeps: 10,
-      tag: { es: 'Grupo Grande · 10 Huéspedes', en: 'Large Crew · Sleeps 10' },
-      name: { es: 'Habitación Familiar Camas Múltiples', en: 'Family Room Multiple Beds' },
-      beds: { es: 'Múltiples camas · Hasta 10 personas', en: 'Multiple beds · Sleeps up to 10' },
-      desc: {
-        es: 'Para compartir el cuarto entre todos. Consultá la distribución de las camas antes de reservar.',
-        en: 'One shared room for your group. Ask us to confirm the bed layout before booking.'
-      },
-      priceLabel: { es: 'Cotizar tarifa de grupo', en: 'Group WhatsApp rate' },
-      priceNote: { es: 'Confirmá distribución de camas antes de reservar', en: 'Verify exact bed layout before confirming' }
-    },
-    {
-      id: 'family-house-5br',
-      category: 'houses',
-      baseEstimate: 185,
-      sleeps: 16,
-      tag: { es: 'Casa Completa · 5 Habitaciones', en: 'Whole Beach House · 5 BR' },
-      name: { es: 'Casa Familiar (5 Hab · 8 Camas Dobles)', en: 'Family House (5 BR · 8 Double Beds)' },
-      beds: { es: '5 dormitorios · 8 camas dobles · Hasta 16 pers.', en: '5 bedrooms · 8 double beds · Sleeps 16' },
-      desc: {
-        es: 'Nuestra casa más grande, frente al mar. Cinco dormitorios y ocho camas dobles para reunir a toda la familia.',
-        en: 'Our largest beach house has five bedrooms and eight double beds, with space for the whole family.'
-      },
-      priceLabel: { es: '$100–$225/noche (según temporada)', en: '$100–$225/night (seasonal)' },
-      priceNote: { es: 'Dividido entre 10–16 pers.: $12–$20 c/u', en: 'Split across 10–16 guests: $12–$20 pp' }
+      "code": "BASE_REGULAR",
+      "name_es": "Temporada Regular",
+      "name_en": "Regular Season",
+      "season_type": "REGULAR",
+      "start_date": "2026-01-01",
+      "end_date": "2030-12-31",
+      "priority": 1,
+      "min_nights": 1
     }
   ],
-
-  menuCategories: {
-    seafood: [
+  "rooms": [
+    {
+      "id": "MASOS_2",
+      "section": "MASOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Masos 2",
+        "en": "Masos 2"
+      },
+      "short": {
+        "es": "Masos 2",
+        "en": "Masos 2"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MASOS_3",
+      "section": "MASOS",
+      "category": "couples",
+      "baseEstimate": 50,
+      "highEstimate": 65,
+      "extraGuest": 10,
+      "sleeps": 2,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Masos 3",
+        "en": "Masos 3"
+      },
+      "short": {
+        "es": "Masos 3",
+        "en": "Masos 3"
+      },
+      "beds": {
+        "es": "1 cama matrimonial · Baño privado, A/C, TV",
+        "en": "1 full bed · Private bath, A/C, TV"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MASOS_4",
+      "section": "MASOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Masos 4",
+        "en": "Masos 4"
+      },
+      "short": {
+        "es": "Masos 4",
+        "en": "Masos 4"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MASOS_5",
+      "section": "MASOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Masos 5",
+        "en": "Masos 5"
+      },
+      "short": {
+        "es": "Masos 5",
+        "en": "Masos 5"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MASOS_6",
+      "section": "MASOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Masos 6",
+        "en": "Masos 6"
+      },
+      "short": {
+        "es": "Masos 6",
+        "en": "Masos 6"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MASOS_7",
+      "section": "MASOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Masos 7",
+        "en": "Masos 7"
+      },
+      "short": {
+        "es": "Masos 7",
+        "en": "Masos 7"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "TORTUGA_1",
+      "section": "TORTUGA",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 9,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Tortuga 1",
+        "en": "Tortuga 1"
+      },
+      "short": {
+        "es": "Tortuga 1",
+        "en": "Tortuga 1"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 2 mat, 1 individual, 2 hamacas, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 2 full, 1 twin, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "TORTUGA_2",
+      "section": "TORTUGA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Tortuga 2",
+        "en": "Tortuga 2"
+      },
+      "short": {
+        "es": "Tortuga 2",
+        "en": "Tortuga 2"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "TORTUGA_3",
+      "section": "TORTUGA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Tortuga 3",
+        "en": "Tortuga 3"
+      },
+      "short": {
+        "es": "Tortuga 3",
+        "en": "Tortuga 3"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_1",
+      "section": "CANALETA",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 90,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 1",
+        "en": "Canaleta 1"
+      },
+      "short": {
+        "es": "Canaleta 1",
+        "en": "Canaleta 1"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 mat, 2 hamacas, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 full bed, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_2",
+      "section": "CANALETA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 2",
+        "en": "Canaleta 2"
+      },
+      "short": {
+        "es": "Canaleta 2",
+        "en": "Canaleta 2"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_3",
+      "section": "CANALETA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 3",
+        "en": "Canaleta 3"
+      },
+      "short": {
+        "es": "Canaleta 3",
+        "en": "Canaleta 3"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C, TV, sala con 2 hamacas",
+        "en": "1 full bed, 1 twin · Private bath, A/C, TV, lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_4",
+      "section": "CANALETA",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 4,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 4",
+        "en": "Canaleta 4"
+      },
+      "short": {
+        "es": "Canaleta 4",
+        "en": "Canaleta 4"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala con 2 hamacas",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_5",
+      "section": "CANALETA",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 8,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 5",
+        "en": "Canaleta 5"
+      },
+      "short": {
+        "es": "Canaleta 5",
+        "en": "Canaleta 5"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 2 mat, 2 hamacas, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 2 full beds, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_6",
+      "section": "CANALETA",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 6",
+        "en": "Canaleta 6"
+      },
+      "short": {
+        "es": "Canaleta 6",
+        "en": "Canaleta 6"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 mat, 2 hamacas, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 full bed, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_7",
+      "section": "CANALETA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 7",
+        "en": "Canaleta 7"
+      },
+      "short": {
+        "es": "Canaleta 7",
+        "en": "Canaleta 7"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C",
+        "en": "1 full bed, 1 twin · Private bath, A/C"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_8",
+      "section": "CANALETA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 8",
+        "en": "Canaleta 8"
+      },
+      "short": {
+        "es": "Canaleta 8",
+        "en": "Canaleta 8"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C",
+        "en": "1 full bed, 1 twin · Private bath, A/C"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CANALETA_9",
+      "section": "CANALETA",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 10,
+      "sleeps": 3,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Canaleta 9",
+        "en": "Canaleta 9"
+      },
+      "short": {
+        "es": "Canaleta 9",
+        "en": "Canaleta 9"
+      },
+      "beds": {
+        "es": "1 cama mat, 1 individual · Baño privado, A/C",
+        "en": "1 full bed, 1 twin · Private bath, A/C"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "PIEDRAS_1",
+      "section": "PIEDRAS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Piedras 1",
+        "en": "Piedras 1"
+      },
+      "short": {
+        "es": "Piedras 1",
+        "en": "Piedras 1"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 mat, 2 hamacas, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 full bed, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "PIEDRAS_2",
+      "section": "PIEDRAS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Piedras 2",
+        "en": "Piedras 2"
+      },
+      "short": {
+        "es": "Piedras 2",
+        "en": "Piedras 2"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 mat, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 full bed, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "2PISOS_1",
+      "section": "2PISOS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "2Pisos 1",
+        "en": "2Pisos 1"
+      },
+      "short": {
+        "es": "2Pisos 1",
+        "en": "2Pisos 1"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 mat, 2 hamacas, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 full bed, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "2PISOS_2",
+      "section": "2PISOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 0,
+      "sleeps": 2,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "2Pisos 2",
+        "en": "2Pisos 2"
+      },
+      "short": {
+        "es": "2Pisos 2",
+        "en": "2Pisos 2"
+      },
+      "beds": {
+        "es": "1 cama matrimonial · Baño privado, A/C, TV",
+        "en": "1 full bed · Private bath, A/C, TV"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta).",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season)."
+      }
+    },
+    {
+      "id": "MANGOS_1",
+      "section": "MANGOS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 5,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Mangos 1",
+        "en": "Mangos 1"
+      },
+      "short": {
+        "es": "Mangos 1",
+        "en": "Mangos 1"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 individual, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 twin, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MANGOS_2",
+      "section": "MANGOS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Mangos 2",
+        "en": "Mangos 2"
+      },
+      "short": {
+        "es": "Mangos 2",
+        "en": "Mangos 2"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala: 1 mat, 1 ventilador",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge: 1 full bed, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MANGOS_3",
+      "section": "MANGOS",
+      "category": "couples",
+      "baseEstimate": 60,
+      "highEstimate": 80,
+      "extraGuest": 0,
+      "sleeps": 2,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Mangos 3",
+        "en": "Mangos 3"
+      },
+      "short": {
+        "es": "Mangos 3",
+        "en": "Mangos 3"
+      },
+      "beds": {
+        "es": "1 cama matrimonial · Baño privado, A/C, TV",
+        "en": "1 full bed · Private bath, A/C, TV"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta).",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season)."
+      }
+    },
+    {
+      "id": "MANGOS_4",
+      "section": "MANGOS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 4,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Mangos 4",
+        "en": "Mangos 4"
+      },
+      "short": {
+        "es": "Mangos 4",
+        "en": "Mangos 4"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C",
+        "en": "Private room: 2 full beds, private bath, A/C"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MANGOS_5",
+      "section": "MANGOS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Mangos 5",
+        "en": "Mangos 5"
+      },
+      "short": {
+        "es": "Mangos 5",
+        "en": "Mangos 5"
+      },
+      "beds": {
+        "es": "Cuarto privado: 3 mat, baño privado, A/C",
+        "en": "Private room: 3 full beds, private bath, A/C"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "MANGOS_6",
+      "section": "MANGOS",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Mangos 6",
+        "en": "Mangos 6"
+      },
+      "short": {
+        "es": "Mangos 6",
+        "en": "Mangos 6"
+      },
+      "beds": {
+        "es": "Cuarto privado: 3 mat, baño privado, A/C",
+        "en": "Private room: 3 full beds, private bath, A/C"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "COSMIC_1",
+      "section": "COSMIC",
+      "category": "families",
+      "baseEstimate": 90,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 6,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Cosmic 1 (King Suite)",
+        "en": "Cosmic 1 (King Suite)"
+      },
+      "short": {
+        "es": "Cosmic 1 (King Suite)",
+        "en": "Cosmic 1 (King Suite)"
+      },
+      "beds": {
+        "es": "Cuarto privado: 1 cama King, baño privado, A/C · Sala: 2 mat, 2do baño privado, 2 hamacas, 1 ventilador",
+        "en": "Private room: 1 King bed, private bath, A/C · Lounge: 2 full beds, 2nd private bath, 2 hammocks, 1 fan"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "COSMIC_2",
+      "section": "COSMIC",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 4,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Cosmic 2",
+        "en": "Cosmic 2"
+      },
+      "short": {
+        "es": "Cosmic 2",
+        "en": "Cosmic 2"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala con 2 hamacas",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "COSMIC_3",
+      "section": "COSMIC",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 4,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Cosmic 3",
+        "en": "Cosmic 3"
+      },
+      "short": {
+        "es": "Cosmic 3",
+        "en": "Cosmic 3"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala con 2 hamacas",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "COSMIC_4",
+      "section": "COSMIC",
+      "category": "families",
+      "baseEstimate": 70,
+      "highEstimate": 100,
+      "extraGuest": 10,
+      "sleeps": 4,
+      "cashOnly": false,
+      "acIncluded": true,
+      "privatePool": false,
+      "outsideFoodAllowed": false,
+      "name": {
+        "es": "Cosmic 4",
+        "en": "Cosmic 4"
+      },
+      "short": {
+        "es": "Cosmic 4",
+        "en": "Cosmic 4"
+      },
+      "beds": {
+        "es": "Cuarto privado: 2 mat, baño privado, A/C · Sala con 2 hamacas",
+        "en": "Private room: 2 full beds, private bath, A/C · Lounge w/ 2 hammocks"
+      },
+      "desc": {
+        "es": "A/C y baño privado incluidos. Tarifa base para 2 personas ( regular /  alta), + por huésped adicional.",
+        "en": "A/C and private bath included. Couple base rate ( regular /  high season), + per extra guest."
+      }
+    },
+    {
+      "id": "CASA_SUENO",
+      "section": "CASA_SUENO",
+      "category": "houses",
+      "baseEstimate": 300,
+      "highEstimate": 400,
+      "extraGuest": 0,
+      "sleeps": 18,
+      "cashOnly": true,
+      "acIncluded": true,
+      "privatePool": true,
+      "outsideFoodAllowed": true,
+      "name": {
+        "es": "Casa de Sueño (5BR Pool)",
+        "en": "Casa de Sueño (5BR Pool)"
+      },
+      "short": {
+        "es": "Casa de Sueño (5BR Pool)",
+        "en": "Casa de Sueño (5BR Pool)"
+      },
+      "beds": {
+        "es": "5 dormitorios c/ A/C, 9 camas, 3 baños, piscina privada, refri, cafetera, licuadora, microondas (sin cocina; comida externa OK · SOLO EFECTIVO)",
+        "en": "5 A/C bedrooms, 9 beds, 3 baths, private pool, fridge, coffee maker, blender, microwave (no stove; outside food OK · CASH ONLY)"
+      },
+      "desc": {
+        "es": "Casa privada frente al mar con piscina propia. Comida y bebidas externas permitidas (sin cocina). Pago solo en efectivo.",
+        "en": "Private beachfront 5BR pool house. Outside food & drinks welcome (no stove). Cash payment only."
+      }
+    }
+  ],
+  "menuCategories": {
+    "seafood": [
       {
-        name: { es: 'Langosta rellena', en: 'Stuffed lobster' },
-        desc: { es: 'Langosta fresca de la costa rellena al gratín con arroz, ensalada fresca y limón.', en: 'Fresh local Pacific lobster stuffed and baked, served with rice, crisp salad & lime.' },
-        price: '$15–$16'
+        "sku": "MT-01",
+        "name": {
+          "es": "Mar y Tierra / Churrasco Argentino",
+          "en": "Mar y Tierra / Churrasco Argentino"
+        },
+        "desc": {
+          "es": "Carnes y Pollo",
+          "en": "Carnes y Pollo"
+        },
+        "price": "$20"
       },
       {
-        name: { es: 'Sopa de mariscos o langosta', en: 'Seafood or lobster soup' },
-        desc: { es: 'Receta costeña abundante con mariscos frescos del día comprados a pescadores de El Cuco.', en: 'A rich broth made with the day’s catch from El Cuco.' },
-        price: { es: 'Según el día', en: 'Daily market price' }
+        "sku": "MT-04",
+        "name": {
+          "es": "Lomito de Res a la Plancha (8 oz)",
+          "en": "Lomito de Res a la Plancha (8 oz)"
+        },
+        "desc": {
+          "es": "Carnes y Pollo",
+          "en": "Carnes y Pollo"
+        },
+        "price": "$16.50"
       },
       {
-        name: { es: 'Ceviche de camarón o pescado', en: 'Shrimp or fish ceviche' },
-        desc: { es: 'Preparado al momento con limón fresco, cilantro, cebolla morada y tortilla o galleta.', en: 'Made to order with fresh lime, cilantro, red onion, and crisp chips.' },
-        price: '$10'
+        "sku": "MT-08",
+        "name": {
+          "es": "Pechuga de Pollo a la Plancha (8 oz)",
+          "en": "Pechuga de Pollo a la Plancha (8 oz)"
+        },
+        "desc": {
+          "es": "Carnes y Pollo",
+          "en": "Carnes y Pollo"
+        },
+        "price": "$14"
       },
       {
-        name: { es: 'Pescado frito o filete a la plancha', en: 'Fried fish or grilled fillet' },
-        desc: { es: 'Pescado entero crujiente directo del Pacífico servido bajo las ramadas de palma.', en: 'Crispy whole Pacific fish or grilled fillet served under the thatched beach ramadas.' },
-        price: '$10–$14'
+        "sku": "CV-01",
+        "name": {
+          "es": "Mixto de La Tortuga Verde",
+          "en": "Mixto de La Tortuga Verde"
+        },
+        "desc": {
+          "es": "Ceviches",
+          "en": "Ceviches"
+        },
+        "price": "$20"
       },
       {
-        name: { es: 'Pupusas de camarón y langosta', en: 'Shrimp & Lobster Pupusas' },
-        desc: { es: 'Nuestra especialidad playera ("Casa de la Pupusa de Langosta") recién salidas de la plancha.', en: 'Signature coastal pupusas ("Casa de la Pupusa de Langosta") hot off the griddle.' },
-        price: { es: 'Al momento', en: 'To order' }
+        "sku": "CV-02",
+        "name": {
+          "es": "Ceviche de Camarón Mediano",
+          "en": "Ceviche de Camarón Mediano"
+        },
+        "desc": {
+          "es": "Ceviches",
+          "en": "Ceviches"
+        },
+        "price": "$16.50"
+      },
+      {
+        "sku": "CV-04",
+        "name": {
+          "es": "Ceviche de Pescado / Camaroncillo",
+          "en": "Ceviche de Pescado / Camaroncillo"
+        },
+        "desc": {
+          "es": "Ceviches",
+          "en": "Ceviches"
+        },
+        "price": "$13"
+      },
+      {
+        "sku": "CV-07",
+        "name": {
+          "es": "Ceviche de Conchas",
+          "en": "Ceviche de Conchas"
+        },
+        "desc": {
+          "es": "Ceviches",
+          "en": "Ceviches"
+        },
+        "price": "$11"
+      },
+      {
+        "sku": "SF-01",
+        "name": {
+          "es": "Langosta La Tortuga Verde (Rellena)",
+          "en": "Langosta La Tortuga Verde (Rellena)"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$29"
+      },
+      {
+        "sku": "SF-02",
+        "name": {
+          "es": "Mariscada Completa",
+          "en": "Mariscada Completa"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$28"
+      },
+      {
+        "sku": "SF-03",
+        "name": {
+          "es": "Langosta a la Plancha o al Ajillo",
+          "en": "Langosta a la Plancha o al Ajillo"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$25"
+      },
+      {
+        "sku": "SF-04",
+        "name": {
+          "es": "Camarones al Gusto",
+          "en": "Camarones al Gusto"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$22"
+      },
+      {
+        "sku": "SF-08",
+        "name": {
+          "es": "1/2 Mariscada",
+          "en": "1/2 Mariscada"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$18"
+      },
+      {
+        "sku": "SF-09",
+        "name": {
+          "es": "Filete de Pescado / Pescado Grande",
+          "en": "Filete de Pescado / Pescado Grande"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$18"
+      },
+      {
+        "sku": "SF-11",
+        "name": {
+          "es": "Pescado Entero (Normal)",
+          "en": "Pescado Entero (Normal)"
+        },
+        "desc": {
+          "es": "Mariscos",
+          "en": "Mariscos"
+        },
+        "price": "$14"
       }
     ],
-    breakfast: [
+    "breakfast": [
       {
-        name: { es: 'Desayuno típico (7–10 AM)', en: 'Local breakfast (7–10 AM)' },
-        desc: { es: 'Huevos al gusto, frijoles molidos, plátano frito, queso fresco y tortillas calientes.', en: 'Eggs to order, refried beans, sweet plantains, local cheese & warm corn tortillas.' },
-        price: '$2.50 / pers.'
+        "sku": "BF-01",
+        "name": {
+          "es": "Omelette Jamón y Queso (c/ café refill)",
+          "en": "Omelette Jamón y Queso (c/ café refill)"
+        },
+        "desc": {
+          "es": "Desayunos (Hasta 10 AM)",
+          "en": "Desayunos (Hasta 10 AM)"
+        },
+        "price": "$9"
       },
       {
-        name: { es: 'Crepa de chocolate y fruta', en: 'Chocolate and fruit crêpe' },
-        desc: { es: 'Dulce favorito de media mañana acompañado de café negro o licuado natural.', en: 'Chocolate, fruit and granola on a warm crêpe. Try it with a coffee or a fruit smoothie.' },
-        price: { es: 'De la casa', en: 'House special' }
+        "sku": "BF-02",
+        "name": {
+          "es": "Desayuno Saludable (Fruta/Granola/Yogurt)",
+          "en": "Desayuno Saludable (Fruta/Granola/Yogurt)"
+        },
+        "desc": {
+          "es": "Desayunos (Hasta 10 AM)",
+          "en": "Desayunos (Hasta 10 AM)"
+        },
+        "price": "$8.50"
       },
       {
-        name: { es: 'Fruta con yogur y granola', en: 'Fruit, yogurt and granola' },
-        desc: { es: 'Papaya, banano, piña y sandía de temporada con granola artesanal y jugo natural.', en: 'Seasonal papaya, banana, pineapple & watermelon with granola and fresh juice.' },
-        price: { es: 'De temporada', en: 'Seasonal' }
+        "sku": "BF-03",
+        "name": {
+          "es": "Desayuno Típico Salvadoreño (c/ café)",
+          "en": "Desayuno Típico Salvadoreño (c/ café)"
+        },
+        "desc": {
+          "es": "Desayunos (Hasta 10 AM)",
+          "en": "Desayunos (Hasta 10 AM)"
+        },
+        "price": "$7.75"
       },
       {
-        name: { es: 'Café en el lobby', en: 'Lobby coffee' },
-        desc: { es: 'Café caliente gratis para amanecer viendo las olas antes de salir a surfear o caminar por la playa.', en: 'Free morning coffee for overnight guests before dawn-patrol surf or a walk on the beach.' },
-        price: { es: 'Gratis para huéspedes', en: 'Free for guests' }
+        "sku": "BF-04",
+        "name": {
+          "es": "Tostadas Francesas / Pancakes c/ Maple",
+          "en": "Tostadas Francesas / Pancakes c/ Maple"
+        },
+        "desc": {
+          "es": "Desayunos (Hasta 10 AM)",
+          "en": "Desayunos (Hasta 10 AM)"
+        },
+        "price": "$6"
       }
     ],
-    happyhour: [
+    "happyhour": [
       {
-        name: { es: 'Happy hour · Cócteles 2×1', en: 'Happy hour · 2-for-1 cocktails' },
-        desc: { es: 'Cócteles 2x1 en atardecer (~4:30–6:30 PM), cervezas bien frías y música relajada frente al mar.', en: 'Sunset cocktail specials (approx. 4:30–6:30 PM), ice-cold beers & ocean breeze.' },
-        price: { es: 'Vie–Dom 4:30–6:30 PM', en: 'Fri–Sun 4:30–6:30 PM' }
+        "sku": "DR-05",
+        "name": {
+          "es": "Limonada Natural / Hierbabuena",
+          "en": "Limonada Natural / Hierbabuena"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$3"
       },
       {
-        name: { es: 'Pizza al horno', en: 'Oven-baked pizza' },
-        desc: { es: 'Nuestra novedad favorita del fin de semana para compartir en familia tras la liberación de tortugas.', en: 'Weekend crowd favorite baked to order — ideal after the 4:30 PM turtle release.' },
-        price: { es: 'Fines de semana', en: 'Weekend menu' }
+        "sku": "DR-08",
+        "name": {
+          "es": "Licuado La Tortuga (Frutas)",
+          "en": "Licuado La Tortuga (Frutas)"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$5"
       },
       {
-        name: { es: 'Hamburguesa, fajitas y club sándwich', en: 'Burgers, shrimp fajitas and clubs' },
-        desc: { es: 'Clásicos accesibles para después de surfear en Playa El Esterón o Las Flores.', en: 'Burgers, fajitas and sandwiches after a morning in the water.' },
-        price: '$5–$5.50'
+        "sku": "DR-11",
+        "name": {
+          "es": "Cerveza Golden / Pilsener",
+          "en": "Cerveza Golden / Pilsener"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$2.25"
       },
       {
-        name: { es: 'Limonada Natural y Licuados Tropicales', en: 'Fresh-Squeezed Lemonade & Tropical Smoothies' },
-        desc: { es: 'Bebidas naturales sin conservantes preparadas al momento.', en: 'Real pressed limeade and blended seasonal fruit smoothies.' },
-        price: '$1.75+'
+        "sku": "DR-12",
+        "name": {
+          "es": "Cerveza Suprema",
+          "en": "Cerveza Suprema"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$3"
+      },
+      {
+        "sku": "DR-13",
+        "name": {
+          "es": "Corona / Modelo / Heineken / Michelob",
+          "en": "Corona / Modelo / Heineken / Michelob"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$3.25"
+      },
+      {
+        "sku": "DR-14",
+        "name": {
+          "es": "Margarita de Fresa",
+          "en": "Margarita de Fresa"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$8"
+      },
+      {
+        "sku": "DR-15",
+        "name": {
+          "es": "Piña Colada / Margarita Clásica",
+          "en": "Piña Colada / Margarita Clásica"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$7"
+      },
+      {
+        "sku": "BT-01",
+        "name": {
+          "es": "Boca de La Tortuga (Compartir)",
+          "en": "Boca de La Tortuga (Compartir)"
+        },
+        "desc": {
+          "es": "Bocas y Otros",
+          "en": "Bocas y Otros"
+        },
+        "price": "$20"
+      },
+      {
+        "sku": "BT-09",
+        "name": {
+          "es": "Sopa de Pescado o Pollo",
+          "en": "Sopa de Pescado o Pollo"
+        },
+        "desc": {
+          "es": "Bocas y Otros",
+          "en": "Bocas y Otros"
+        },
+        "price": "$11"
+      },
+      {
+        "sku": "BT-13",
+        "name": {
+          "es": "Hamburguesa / Sándwich de Pescado",
+          "en": "Hamburguesa / Sándwich de Pescado"
+        },
+        "desc": {
+          "es": "Bocas y Otros",
+          "en": "Bocas y Otros"
+        },
+        "price": "$10"
+      },
+      {
+        "sku": "WK-01",
+        "name": {
+          "es": "Pupusa de Langosta (Firma)",
+          "en": "Pupusa de Langosta (Firma)"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$7"
+      },
+      {
+        "sku": "WK-02",
+        "name": {
+          "es": "Pupusa de Camarón",
+          "en": "Pupusa de Camarón"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$5"
+      },
+      {
+        "sku": "WK-03",
+        "name": {
+          "es": "Pupusa Carne / Camaroncillo",
+          "en": "Pupusa Carne / Camaroncillo"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$4"
+      },
+      {
+        "sku": "WK-04",
+        "name": {
+          "es": "Pupusa de Pollo",
+          "en": "Pupusa de Pollo"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$2"
+      },
+      {
+        "sku": "WK-05",
+        "name": {
+          "es": "Pupusa Queso/Frijol/Jalapeño/Ajo",
+          "en": "Pupusa Queso/Frijol/Jalapeño/Ajo"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$1.50"
+      },
+      {
+        "sku": "WK-06",
+        "name": {
+          "es": "Tacos de Pescado o Camaroncillo",
+          "en": "Tacos de Pescado o Camaroncillo"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$10"
+      },
+      {
+        "sku": "WK-07",
+        "name": {
+          "es": "Tacos de Pollo o Res",
+          "en": "Tacos de Pollo o Res"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$8"
+      },
+      {
+        "sku": "WK-08",
+        "name": {
+          "es": "Burrito de Res o Pollo",
+          "en": "Burrito de Res o Pollo"
+        },
+        "desc": {
+          "es": "Especiales Fin de Semana",
+          "en": "Especiales Fin de Semana"
+        },
+        "price": "$6"
+      },
+      {
+        "sku": "LQ-01",
+        "name": {
+          "es": "Descorche (Botella + Hielo + 3 Limones)",
+          "en": "Descorche (Botella + Hielo + 3 Limones)"
+        },
+        "desc": {
+          "es": "Licores y Descorche",
+          "en": "Licores y Descorche"
+        },
+        "price": "$10"
+      },
+      {
+        "sku": "DP-15",
+        "name": {
+          "es": "Pasadía Estándar ($15 Consumible)",
+          "en": "Pasadía Estándar ($15 Consumible)"
+        },
+        "desc": {
+          "es": "Pasadía / Day Pass",
+          "en": "Pasadía / Day Pass"
+        },
+        "price": "$15"
+      },
+      {
+        "sku": "DP-25",
+        "name": {
+          "es": "Pasadía Verde Beach & Bucket ($25)",
+          "en": "Pasadía Verde Beach & Bucket ($25)"
+        },
+        "desc": {
+          "es": "Pasadía / Day Pass",
+          "en": "Pasadía / Day Pass"
+        },
+        "price": "$25"
+      },
+      {
+        "sku": "DP-35",
+        "name": {
+          "es": "Pasadía VIP Sunset ($35)",
+          "en": "Pasadía VIP Sunset ($35)"
+        },
+        "desc": {
+          "es": "Pasadía / Day Pass",
+          "en": "Pasadía / Day Pass"
+        },
+        "price": "$35"
       }
     ],
-    veg: [
+    "veg": [
       {
-        name: { es: 'Coco helado', en: 'Fresh coconut' },
-        desc: { es: 'Cortado de nuestras propias palmeras frente al puesto colorido de flores recicladas.', en: 'Chopped fresh from our own palms at the flower-trimmed coconut stand.' },
-        price: '$2.00'
+        "sku": "DR-01",
+        "name": {
+          "es": "Coco Natural Helado",
+          "en": "Coco Natural Helado"
+        },
+        "desc": {
+          "es": "Bebidas y Bar",
+          "en": "Bebidas y Bar"
+        },
+        "price": "$2"
       },
       {
-        name: { es: 'Fajitas o tofu a la plancha', en: 'Veggie fajitas or grilled tofu' },
-        desc: { es: 'Pedí fajitas vegetarianas o veganas. Las preparamos al momento en el restaurante principal.', en: 'Ask for vegetarian or vegan fajitas made to order in our main kitchen.' },
-        price: { es: 'Opción vegana', en: 'Veg / vegan friendly' }
-      },
-      {
-        name: { es: 'Pasta y ensaladas', en: 'Pasta and salads' },
-        desc: { es: 'Platos ligeros sin carne ni lácteos bajo pedido para viajeros ecológicos.', en: 'Simple dairy-free / meat-free comfort plates available on request.' },
-        price: { es: 'Bajo pedido', en: 'Made to order' }
-      },
-      {
-        name: { es: 'Cosmic Cocina', en: 'Cosmic Cocina' },
-        desc: { es: 'Nuestro antiguo café Cosmic Cocina ya no opera por separado. Las opciones veganas viven en el restaurante principal. Pupusas locales de frijol/queso en El Cuco a 4 km.', en: 'Cosmic Cocina is no longer a separate café. The restaurant now serves vegan dishes. For local pupusas, head to El Cuco, 4 km away.' },
-        price: { es: '', en: '' }
+        "sku": "SV-01",
+        "name": {
+          "es": "Orden de Tofu Salteado (1 Caja)",
+          "en": "Orden de Tofu Salteado (1 Caja)"
+        },
+        "desc": {
+          "es": "Veg / Tofu",
+          "en": "Veg / Tofu"
+        },
+        "price": "$6.50"
       }
     ]
-  },
-
-
+  }
 };

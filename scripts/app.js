@@ -4,14 +4,6 @@
   const {rooms,menuCategories,gps}=LTV_DATA;
   const photos=window.ALBUM, img=key=>'assets/images/'+key;
   const pick=key=>photos.find(p=>p.file.startsWith(key+'.'));
-  const names=[
-    ['Canaleta 2 · Doble','Canaleta 2 · Double'],['Canaleta 3 · Doble','Canaleta 3 · Double'],
-    ['Accesible · Piscina','Accessible · Pool view'],['Triple · 1 dormitorio','Triple · 1 bedroom'],
-    ['Canaleta 4 · Cuádruple','Canaleta 4 · Quad'],['Canaleta 1 · Familiar','Canaleta 1 · Family'],
-    ['Apto. Las Piedras 1','Las Piedras 1 apt.'],['Apto. Los Mangos 2','Los Mangos 2 apt.'],
-    ['Familiar · Varias camas','Family · Multiple beds'],['Casa de playa · 5 cuartos','Beach house · 5 bedrooms']
-  ];
-  rooms.forEach((r,i)=>r.short={es:names[i][0],en:names[i][1]});
   const routeData={
     sal:[
       ['Desde San Salvador o el aeropuerto','From San Salvador or the airport'],
@@ -50,7 +42,7 @@
   const showAll=$('#room-more');
   function picker(node,key) {
     const choices=all('[data-'+key+']');
-    node.replaceChildren(...choices.map(b=>new Option((b.innerText || b.textContent).replace(' (10)',''),b.dataset[key])));
+    node.replaceChildren(...choices.map(b=>new Option((b.innerText || b.textContent).replace(/\s*\(\d+\)/,''),b.dataset[key])));
     node.value=state[key];
     node.onchange=()=>choices.find(b=>b.dataset[key]===node.value).click();
   }
@@ -60,35 +52,44 @@
     const candidates=narrow.matches?selected.filter(r=>r.sleeps>=guests):selected;
     const n=candidates.length;
     party.value=guests;
-    all('[data-guests]').forEach(b=>b.disabled=Number(b.dataset.guests)<0?guests<=1:guests>=16);
-    $('#matches').textContent=n+t(n===1?' opción':' opciones',n===1?' option':' options');
-    showAll.hidden=!narrow.matches||n<=3;
+    all('[data-guests]').forEach(b=>b.disabled=Number(b.dataset.guests)<0?guests<=1:guests>=18);
+    $('#matches').textContent=n+t(n===1?' opción':' opciones',n===1?' unit':' units');
+    const limit=narrow.matches?4:8;
+    showAll.hidden=n<=limit;
     showAll.setAttribute('aria-expanded',String(full));
-    showAll.querySelector('span').textContent=full?t('Ver menos','Show fewer'):t('Ver las '+n+' opciones','See all '+n+' options');
+    showAll.querySelector('span').textContent=full?t('Ver menos','Show fewer'):t('Ver las '+n+' unidades','See all '+n+' units');
     if(!n){
-      $('#rooms').innerHTML='<p>'+t('Esta categoría no tiene espacio para '+guests+'.','This category sleeps fewer than '+guests+'.')+'</p><button class="link" id="all-fits">'+t('Ver otras opciones','Show other options')+icon('arrow')+'</button>';
+      $('#rooms').innerHTML='<p>'+t('Esta categoría no tiene espacio para '+guests+'.','This category sleeps fewer than '+guests+'.')+'</p><button class="link" id="all-fits">'+t('Ver otras opciones','Show other units')+icon('arrow')+'</button>';
       $('#all-fits').onclick=()=>$('[data-group=all]').click();
       return;
     }
-    const rows=(narrow.matches&&!full&&n>3)?[candidates[0],candidates[Math.floor((n-1)/2)],candidates[n-1]]:candidates;
+    let rows=candidates;
+    if(!full && n>limit){
+      // Pick a balanced representative spread (cheapest -> mid -> suites -> Casa de Sueno)
+      const picks=[];
+      for(let i=0;i<limit;i++) picks.push(candidates[Math.round(i*(n-1)/(limit-1))]);
+      rows=[...new Map(picks.map(r=>[r.id,r])).values()];
+    }
 
     const opened=all('#rooms details[open]').map(e=>e.id);
     $('#rooms').innerHTML=rows.map(r=>{
-      const simple=r.baseEstimate===45, apt=r.category==='houses'&&r.sleeps===6;
-      const rate=apt?'$90–130':r.sleeps===16?'$100–225':'$'+r.baseEstimate;
-      const note=simple?t('Desde $45 para dos. También podés consultar por el paquete de $60 con desayuno. El desayuno a la carta se cotiza aparte a $2.50 por persona.','From $45 for two. Also ask about the $60 breakfast package. À la carte breakfast is quoted separately at $2.50 per guest.'):r.sleeps===16||apt?t('Precio según temporada. La calculadora usa un estimado de $','Seasonal price. The quote uses an estimate of $')+r.baseEstimate+'.':t('Precio de referencia. Confirmá la tarifa de tu fecha.','Estimated rate. Please confirm your dates.');
-      return '<details id="'+r.id+'" '+(opened.includes(r.id)?'open':'')+'><summary><span>'+t(r.short)+'</span><span class="cap" aria-label="'+t('Capacidad ','Sleeps ')+r.sleeps+'">'+icon('people')+r.sleeps+'</span><span class="rate">'+rate+'</span>'+icon('plus')+'</summary><div><strong>'+t(r.beds)+'</strong><p>'+t(r.desc)+'</p><p class="small">'+note+'</p><button class="btn" data-book="'+r.id+'">'+t('Cotizar estadía','Get a quote')+icon('arrow')+'</button></div></details>';
+      const rate='$'+r.baseEstimate+(r.highEstimate&&r.highEstimate!==r.baseEstimate?'–'+r.highEstimate:'');
+      const liveTag=window.LTV_HEART?.live?(r.availableTonight?t(' · Disponible hoy',' · Open tonight'):t(' · Ocupada hoy',' · Booked tonight')):'';
+      const note=r.cashOnly
+        ? t('Tarifa fija para hasta 18 personas ($'+r.baseEstimate+' regular / $'+r.highEstimate+' alta). Pago solo en efectivo. Comida externa permitida (sin cocina).','Flat rate up to 18 guests ($'+r.baseEstimate+' regular / $'+r.highEstimate+' high season). Cash payment only. Outside food welcome (no stove).')
+        : t('Base pareja ($'+r.baseEstimate+' regular / $'+r.highEstimate+' alta)'+(r.extraGuest?' · +$'+r.extraGuest+'/noche por huésped extra (11+)':'')+'. A/C y baño privado incluidos.','Couple base ($'+r.baseEstimate+' regular / $'+r.highEstimate+' high season)'+(r.extraGuest?' · +$'+r.extraGuest+'/night per extra guest (11+)':'')+'. A/C and private bath included.');
+      return '<details id="'+r.id+'" '+(opened.includes(r.id)?'open':'')+'><summary><span>'+t(r.short)+'</span><span class="cap" aria-label="'+t('Capacidad ','Sleeps ')+r.sleeps+'">'+icon('people')+r.sleeps+'</span><span class="rate">'+rate+'</span>'+icon('plus')+'</summary><div><strong>'+t(r.beds)+liveTag+'</strong><p>'+t(r.desc)+'</p><p class="small">'+note+'</p><button class="btn" data-book="'+r.id+'">'+t('Ver disponibilidad y apartar','Check availability & book')+icon('arrow')+'</button></div></details>';
     }).join('');
   }
   all('[data-guests]').forEach(b=>b.onclick=()=>{
-    guests=Math.min(16,Math.max(1,guests+Number(b.dataset.guests)));
+    guests=Math.min(18,Math.max(1,guests+Number(b.dataset.guests)));
     full=false;partyChosen=true;renderRooms();
   });
   showAll.onclick=()=>{
     full=!full;
     renderRooms();
     const top=$('#rooms').getBoundingClientRect().top;
-    if(top<76 || !full) $('.find-room').scrollIntoView({block:'start'});
+    if(top<76 || !full) ($('.find-room')?.offsetParent?$('.find-room'):$('#habitaciones')).scrollIntoView({block:'start'});
   };
   // Pass along an explicit filter choice only. A returning guest keeps their existing quote.
   document.addEventListener('click',e=>{
@@ -274,7 +275,12 @@
   document.addEventListener('focusin',e=>{
     if(!menu.contains(e.target)&&!toggle.contains(e.target))closeNav();
   });
+  document.addEventListener('ltv:heart-ready',()=>{
+    renderRooms();
+    renderMenu();
+  });
   LTV.boot();
+  window.LTV_HEART?.hydrate();
   function deepLink(initial=false){
     if(location.hash==='#reservar')openQuote();
     else if(rooms.some(r=>'#'+r.id===location.hash))openQuote(location.hash.slice(1));
